@@ -31,6 +31,8 @@ CREATE TABLE IF NOT EXISTS sprints (
     sprint_duration INT,                       -- Duration of the sprint in days
     sprint_start_dayOfWeek STRING,             -- Day of the week when the sprint starts
     sprint_end_dayOfWeek STRING                -- Day of the week when the sprint ends
+    sprint_updated_at TEXT    NULL,
+    sprint_created_at TEXT    NULL,
 );
 
 
@@ -58,9 +60,9 @@ CREATE TABLE IF NOT EXISTS sprints_model (
     cost_per_point NUMBER NULL,
    -- Currency unit, either 'dollars' or 'euros'
     currency_unit TEXT NULL,
-  -- model updated and created
+    -- model updated and created
     sprint_model_updated_at TEXT    NULL,
-  -- model created at
+    -- model created at
     sprint_model_created_at TEXT    NULL
     
     -- Setting a foreign key relationship with the sprints table

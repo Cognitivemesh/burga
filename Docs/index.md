@@ -1,40 +1,26 @@
-# Burga
-It is very simple application for tracking Scrum team member's availability and workloads throughout the increments and sprints.
+# Burga Design Index
 
-## Schema
-We have create a set of boilerplate DML and DDL
+* [Combine React and D3JS](https://wattenberger.com/blog/react-and-d3)
+* [Composable React Charting Example](http://recharts.org/en-US/)
+* [Composable React Charting](https://uber.github.io/react-vis/)
+* [Add dat.gui component](https://davidwalsh.name/dat-gui)
+* [Improve links](https://airbnb.io/visx/linktypes)
+  
+## Annotations
 
-### Role
-This table Stores the different roles within the team. For instance, it could be used for storing the following sample Data:
+* [React Annotation](https://react-annotation.susielu.com/)
+  
+## Sankey Visualization
 
+* [Nivo Sankey](https://nivo.rocks/sankey)
+* [Hierarchical Visualization](http://jsfiddle.net/VividD/3TkJj/)
 
-| RoleID |	RoleName |
-|:----|:-----|
-|1|	Functional Consultant|
-|2|	Developer|
-|3|	Scrum Master|
+## Add Themes
 
-### User
+The composable react charting library is themeable. It uses the same themes used for the rest of the Deck.
 
-* UserID: It is identifier which has a primary key.
-* FirstName Text NOT NULL,
-* LastName Test NOT NULL,
-* User created at Data no null
-* Create a foreign key.
+* [sx-prop](https://theme-ui.com/getting-started/#sx-prop)
+  
+## Node API Example
 
-### Sprint
-
-### Calendar
-
-### Non-working days
-
-### Story
-
-### StoryAssignment
-
-### Capacity
-
-
-## Disclaimer
-
-* **MIT License:** Please use it at your risk. This project is a personal project and it has a significant portion of AI-generated code, so please use at your risk.
+* [Data Driven Presentation](https://github.com/arcdev1/mm_express_api_example)
